@@ -2,19 +2,19 @@ class MidiMacroBridge < Formula
   desc "Translate MIDI events into keystrokes/macros for DAW integration"
   homepage "https://github.com/audiocontrol-org/audiocontrol"
   license any_of: ["MIT", "Apache-2.0"]
-  version "0.4.1"
+  version "0.4.2"
 
   on_macos do
     on_arm do
       url "https://github.com/audiocontrol-org/audiocontrol/releases/download/v#{version}/midi-macro-bridge-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "519cf8987f7fadd74bface2dea233d7a3950d9243b2f965198c81b18d663f29b"
+      sha256 "d5f41219eff5830e405e966a216f38f409432828d66f31263fe5085bb4cdbba1"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/audiocontrol-org/audiocontrol/releases/download/v#{version}/midi-macro-bridge-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5e6f1699032824ece60f72b7b9e242ac41504ccb8411b63d9458015e82dd8145"
+      sha256 "3700a1c3c7059e68841f7d32a737b7a30fe93a4d096e7255ba9fd851efa930db"
     end
   end
 
